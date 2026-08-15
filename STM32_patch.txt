@@ -1,0 +1,9 @@
+We need to implement the port.
+Since we only have the source code from `document-3.txt` which we copied into `src/main.cpp`, we can modify `src/main.cpp` according to the provided instructions.
+The user's prompt is: "Портируй проект с esp на stm, с указанными рекомендациями, выходы дай итоговый вариант , с комментариями, выходы на запись можно подключить, я провожу исследование"
+Translation: "Port the project from esp to stm, with the provided recommendations, give the final variant with comments, write outputs can be connected, I'm doing research"
+
+So we should generate the final `src/main.cpp` code!
+Since there's no build environment set up, our job is just to deliver the final ported codebase (e.g. `main.cpp`).
+
+Let's check if there is an Arduino-CLI or PIO installed via pip?
